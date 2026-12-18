@@ -19,7 +19,7 @@ Freight invoices often show up weeks or months after the shipments they are for,
   - I told the problem as a 3-minute story and a 5-card storyboard. The idea was to forecast invoice costs a few months ahead, compare them to the invoices that actually arrive, and use the error to make the next forecast better.
 - **Python notebook (Assignment 2)**
   - I tested that idea on 208,799 real transactions (2022–2024) worth about $2.67B in invoices.
-  - I created a delay feature (invoice date minus shipping date) and used `plotnine` to explore it by site, region, and transportation mode, then looked for the trend and seasonality a forecast would need.
+  - I created a delay feature (invoice date minus shipping date) and explored it by site, region, and transportation mode, then looked for the trend and seasonality a forecast would need.
 - **Power BI dashboard**
   - I turned the same data into a 4-page interactive dashboard with delay and cost views, a 12-month forecast, and a definitions page.
 
@@ -162,7 +162,6 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 | 4 | Figure out the cost between then and when the actual cost arrives (is calculated) |
 | 5 | Present evidence of loss due to late shipments and display it against what we could have saved and possibly gained |
 
-*Cards 3 and 4 are my best reading of my own handwriting.*
 
 **Key results from Assignment 1**
 
@@ -173,7 +172,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 | Idea from the story | Where it shows up |
 |---|---|
-| Invoices arrive weeks late | The `invoice_delay` feature in the notebook (median 12 days, up to 120) |
+| Invoices arrive weeks late | The invoice_delay feature in the notebook (median 12 days, up to 120) |
 | Forecast the next few months | Seasonality and trend in the notebook, and the 12-month forecast in Power BI |
 | Track errors and recalculate | Not built yet. The dashboard forecasts forward but doesn't compare the forecast to actual invoices |
 
@@ -181,16 +180,17 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 ## Part 2 — Assignment 2: Python Notebook
 
-**Goal:** Test the story with real data by building an invoice delay feature, finding what drives it, and looking for the trend and seasonality that a forecast would need. The notebook is `notebook/Assignment_2.ipynb` (*Transportation Cost Estimation and Forecasting*).
+**Goal:** Test the story with real data by building an invoice delay feature, finding what drives it, and looking for the trend and seasonality that a forecast would need. 
+(*Transportation Cost Estimation and Forecasting*).
 
 **What was done**
 
 | Step | What I did | Result |
 |---|---|---|
-| Load data | Read `tr_data_22_24.csv` into `transdata` | 208,799 rows and 8 columns |
+| Load data | Read tr_data_22_24.csv into transdata | 208,799 rows and 8 columns |
 | Question 1: Data expectation | Compared the data to my Assignment 1 data need | Matches most of it. No weight/volume or separate fees. Missing site and division values were kept as their own group |
 | Question 2: Basic visuals | Bar charts of tasks by site, by site within region, and by mode | US77 is the top site in every region. Less truck load and truck load are tied for top mode |
-| Question 3: Delay feature | Converted both date columns with `pd.to_datetime` and subtracted them to make `invoice_delay` | Mean 20.6, median 12, range 1–120 |
+| Question 3: Delay feature | Converted both date columns with pd.to_datetime and subtracted them to make invoice_delay | Mean 20.6, median 12, range 1–120 |
 | Question 3: Distributions | Histograms and density plots by region and by site | Right skewed everywhere. Region doesn't matter. The international sites have thicker tails |
 | Question 3: Delay vs amount | Scatter plots with a line (log scale on x) overall, by region, and by site | Weak positive relationship that holds across regions and sites |
 | Question 4: Delay by mode | Boxplot, since there are 10 mode levels to compare on one axis | Delay goes from 1 day (parcel) up to about 60 days (less container load) |
@@ -220,7 +220,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
     | Full container load | 30.6 |
     | Less container load | 60.5 |
 
-  - The three international sites average about 26.5–26.9 days and the two US sites about 18.9–19.0 days. In the notebook I said this could be the mode driving the delay and not the site, but I didn't test that directly
+  - The three international sites average about 26.5–26.9 days and the two US sites about 18.9–19.0 days. In the notebook I said this could be the mode driving the delay and not the site
   - Bigger invoices tend to take a bit longer, but the relationship is weak so amount alone can't predict delay
 - **Cost**
   - Less container load is the biggest cost at about $1.39B (52%) and full container load is next at about $853M (32%), so the two container modes together are about 84% of all invoice dollars
@@ -230,54 +230,27 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
   - Because of this I recommend forecasting each mode separately
   - With only three years of data I can't tell for sure if this is true seasonality or something the company does every year, like budget cycles
 
-**Selected outputs**
 
-![Tasks by site](plots/site_task_counts.png)
-
-![Delay by mode](plots/delay_by_mode_boxplot.png)
-
-![Seasonality by mode](plots/seasonality_by_mode_final.png)
-
-**All plots in the `plots/` folder**
-
-| File | What it shows |
-|---|---|
-| site_task_counts.png | Transportation tasks by site |
-| site_task_counts_by_region.png | Tasks by site, split by region |
-| mode_task_counts.png | Tasks by transportation mode |
-| delay_hist_by_region.png | Delay histogram by region |
-| delay_hist_by_site.png | Delay histogram by site |
-| delay_density_by_region.png | Delay density by region |
-| delay_density_by_site.png | Delay density by site |
-| delay_vs_amount.png | Delay vs invoice amount |
-| delay_vs_amount_by_region.png | Delay vs invoice amount by region |
-| delay_vs_amount_by_site.png | Delay vs invoice amount by site |
-| delay_by_mode_boxplot.png | Delay by transportation mode |
-| invoice_time_raw.png | First invoice over time chart (not useful) |
-| aggregation_levels.png | Weekly, monthly, and quarterly totals |
-| monthly_invoice_by_mode.png | Monthly invoice totals by mode |
-| seasonality_by_mode_draft.png | Year over year by mode (first version) |
-| seasonality_by_mode_final.png | Year over year by mode (final version) |
-| storyboard.png | Assignment 1 storyboard |
 
 ---
 
 ## Part 3 — Power BI Dashboard
 
-**Goal:** Let someone explore delay, cost, and the forecast without writing code. The dashboard uses the same three CSV files, with `tr_data_22_24` as the fact table and the site and division files as context tables, all connected in the model view. It has 4 pages.
+**Goal:** Let someone explore delay, cost, and the forecast without writing code. The dashboard uses three CSV files, with tr_data_22_24 as the fact table and the site and division files as context tables, all connected in the model view. It has 4 pages.
 
 **What was done**
 
 - **Page 1 — Overview**
 
-  ![Overview](pbi/01_overview.png)
+  ![Overview](dashboard/01_overview.png)
 
-  - Multi-row cards by city show the average delay and the total cost
+  - Multi-row cards by city show the average delay and the total cost which can be picked to see the individual metrics for each
   - A clustered bar chart shows the sum of invoice amount by transportation mode and region
+  - A slicer to let you view by year
 
 - **Page 2 — Delay Analysis**
 
-  ![Delay Analysis](pbi/02_delay_analysis.png)
+  ![Delay Analysis](dashboard/02_delay_analysis.png)
 
   - A clustered bar chart with error bars shows the average delay by transportation mode
   - A binned column chart shows how many transactions fall at each delay length for each mode
@@ -285,14 +258,14 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 - **Page 3 — Forecast by Mode**
 
-  ![Forecast](pbi/03_forecast_by_mode.png)
+  ![Forecast](dashboard/03_forecast_by_mode.png)
 
   - A line chart of the sum of invoice amount by year and month with a 12-month forecast made with the Analyze tab
   - Drill down was used to look at specific years and months
 
 - **Page 4 — Data Terms and Definitions**
 
-  ![Definitions](pbi/04_data_terms_definitions.png)
+  ![Definitions](dashboard/04_data_terms_definitions.png)
 
   - Gives an overview of the project, the data source, the two YouTube tutorials I used for the multi-row cards, and definitions for Avg Delay, City, Delay, Invoice amount, Mode, Region, Site, and Year
 
@@ -306,7 +279,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 **How to use the dashboard**
 
-1. Open the `.pbix` file in Power BI Desktop
+1. Open the assignment 3 file in Power BI Desktop
 2. Use the page tabs to move between the 4 pages
 3. Use the city, year, and division slicers to filter what you see
 4. Hover over a visual to see exact values, and use drill down on the forecast page to switch between year and month
@@ -317,24 +290,19 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 **Python notebook**
 
-1. Clone the repository and make sure `tr_data_22_24.csv` is in the `data/` folder
+1. Clone the repository and make sure *tr_data_22_24.csv* is in the *data/* folder
 2. Open VS Code and install the Jupyter Notebook Extension and Python Extension
-3. Install the packages needed:
-
-   ```
-   pip install pandas numpy plotnine jupyter
-   ```
-4. Open `notebook/Assignment_2.ipynb`. The notebook reads the data from `../data/tr_data_22_24.csv`, so keep the `notebook/` and `data/` folders next to each other
-5. Run the notebook from top to bottom. The plots and written explanations are also saved in the notebook so it can be read on GitHub without running it
+3. Open the Notebook *Assignment_2.ipynb*. The notebook reads the data from *pd.read(../data/tr_data_22_24.csv)*, so keep the *notebook* and *data* folders next to each other
+4. Run the notebook from top to bottom. which will give you all of the available visualizations from the notebook
 
 **Power BI dashboard**
 
-1. Install Power BI Desktop (free, Windows)
-2. Open the `.pbix` file in the `pbi/` folder
-3. If Power BI asks for the data, point it to the three CSV files in `data/`
-4. To just preview it, look at the screenshots in `pbi/`
+1. Install Power BI Desktop 
+2. Open the *assignment 3* file in the dashboard folder
+3. If Power BI asks for the data, press get data and connect it the three CSV files in data
+4. To just preview it, look at the screenshots in the dashboard folder
 
-**Tools used:** Python, pandas, NumPy, plotnine, VS Code (Jupyter Notebook Extension), Power BI Desktop
+**Tools used:** Python, pandas, numpy, plotnine, VS Code, Jupyter Noteboos, Power BI Desktop
 
 ---
 
@@ -359,11 +327,10 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 | **Power BI Dashboard** |
 | --- |
 | Connected the fact table and the two context tables in the model view |
-| Built 4 pages: Overview, Delay Analysis, Forecast by Mode, and Data Terms and Definitions |
+| Built 4 pages for Overview, Delay Analysis, Forecast by Mode, and Data Terms and Definitions |
 | Added slicers for city, year, and division, error bars, and a binned delay chart |
 | Added a 12-month forecast of invoice amount |
 
-**Next steps:** add a forecast vs actual comparison (the "track errors and recalculate" idea from my story), forecast each mode separately, and fix the forecast band so it doesn't go below zero.
 
 ---
 
@@ -377,9 +344,6 @@ Questions about the dashboard: Lewis210@csusm.edu
 **References**
 
 - Majid Karimi, *OM621 Course Material*
-- Kibirige, H. *plotnine: A grammar of graphics for Python*. https://plotnine.org
 - The pandas data library. *pandas.Grouper*. https://pandas.pydata.org/docs/reference/api/pandas.Grouper.html
 - Just Ask Jake, *How to use Multi-Row Card Visualizations in Power BI* (YouTube)
 - Jack Kristers, *How to use Multi-Row Card Visualizations in Power BI* (YouTube)
-
-**Related work:** the original [README.md](README.md) covers my earlier OM 620 work (data cleaning and safety stock on a different dataset). It is separate from the OM 621 work in this file.
