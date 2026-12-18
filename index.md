@@ -16,11 +16,11 @@ Email: Zacharylew777@gmail.com
 
 ---
 
-## Educational Milestones
+## Completed Projects
 
-This Link will take you to my Educational Milestone page
+This Link will take you to my Completed Projects/Educational Milestone page
 
-[Educational Milestones](https://zllewis1.github.io/Educational-Milestones/)
+[Completed Projects](https://zllewis1.github.io/Educational-Milestones/)
 
 **Tools:** Power BI, Python, storytelling with data
 
