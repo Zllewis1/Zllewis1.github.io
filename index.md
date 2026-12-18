@@ -3,8 +3,9 @@
 
 Email: Zacharylew777@gmail.com 
 
-[LinkedIn](https://www.linkedin.com/in/zachary-lewis-655365297/)
-[My Github Repository](https://github.com/Zllewis1/Zllewis1.github.io)
+- [LinkedIn](https://www.linkedin.com/in/zachary-lewis-655365297/)
+
+- [My Github Repository](https://github.com/Zllewis1/Zllewis1.github.io)
 
 ---
 
