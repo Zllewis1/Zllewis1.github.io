@@ -23,6 +23,7 @@ This Link will take you to my Educational Milestone page
 [Educational Milestones](https://zllewis1.github.io/Educational-Milestones/)
 
 **Tools:** Power BI, Python, storytelling with data
+
 Analyzed freight invoice delays at Men's Wearhouse to find where the process breaks down and what it costs. Presented the findings as a 3-minute data story with recommendations.
 
 
@@ -33,6 +34,7 @@ This Link will take you to my 620 Assignments subpage
 [OM620 Assignments](https://zllewis1.github.io/OM620Assignments/) 
 
 **Tools:** Python (pandas), SQL
+
 Cleaned a raw transaction dataset and calculated safety stock levels to balance service levels against inventory cost.
 
 
@@ -43,6 +45,7 @@ This Link will take you to my 621 Assignments subpage
 [OM621 Assignments](https://zllewis1.github.io/OM621Assignments/) 
 
 **Tools:** Power BI
+
 Built an interactive dashboard on 2022–2024 transportation data to track [metrics] and support forecasting.
 
 ---
@@ -50,8 +53,11 @@ Built an interactive dashboard on 2022–2024 transportation data to track [metr
 ### Learned Skills
 
 **Analytics:** Python, SQL, Power BI, forecasting, data cleaning
+
 **Research and Policy:** Policy research, legislative research, document drafting
+
 **Operations and Leadership:** Stakeholder communication, event operations, process improvement, meeting facilitation
+
 **Communications:** Canva, Instagram marketing and advertising
 
 ---
