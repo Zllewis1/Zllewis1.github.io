@@ -16,6 +16,28 @@ Email: Zacharylew777@gmail.com
 
 ---
 
+## Educational Milestones
+
+This Link will take you to my Educational Milestone page
+
+[Educational Milestones](https://zllewis1.github.io/Educational-Milestones/) 
+
+
+### OM620 Assignments
+
+This Link will take you to my 620 Assignments subpage
+
+[OM620 Assignments](https://zllewis1.github.io/OM620Assignments/) 
+
+
+### OM621 Assignments
+
+This Link will take you to my 621 Assignments subpage
+
+[OM621 Assignments](https://zllewis1.github.io/OM621Assignments/) 
+
+---
+
 ### Education
 **California State University San Marcos**
 
@@ -80,20 +102,7 @@ Email: Zacharylew777@gmail.com
 
 ## How to Make a Subfolder
 
-[How to make a subpage like this](https://zllewis1.github.io/portfolio-guide/)
-
-## Educational Milestones
-
-This Link will take you to my Educational Milestone page
-
-[Educational Milestones](https://zllewis1.github.io/Educational-Milestones/) 
-
-### OM621 Assignments
-
-This Link will take you to my 621 Assignments subpage
-
-[OM621 Assignments](https://zllewis1.github.io/OM621Assignments/) 
-
+[How to make a subpage](https://zllewis1.github.io/portfolio-guide/)
 ---
 
 ## Learned Skills 
