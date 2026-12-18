@@ -1,6 +1,6 @@
 # OM 621 Assignments — Transportation Invoice Delay & Cost Forecasting
 
-This repository contains work for OM 621 on a transportation dataset that was provided to us. The work is split into three parts that build on each other
+This index contains work for OM 621 on a transportation dataset that was provided to me. The work is split into three parts that build on each other
 
 1. **Assignment 1 — The story:** a Who, What, How, a 3-minute story, and a storyboard for the business problem.
 2. **Assignment 2 — Python notebook:** exploring invoice delays and finding patterns that could support a forecast.
@@ -30,7 +30,7 @@ Freight invoices often show up weeks or months after the shipments they are for,
 ## Purpose
 
 - **Tell the business problem as a story**
-  - This repository shows how I took a real supply chain problem (late invoices) and explained it with a Who, What, How, a 3-minute story, and a storyboard so a non-technical person can understand it
+  - This index shows how I took a real supply chain problem (late invoices) and explained it with a Who, What, How, a 3-minute story, and a storyboard so a non-technical person can understand it
 
 - **Prepare and explore the data in Python**
   - The notebook shows how I built a delay feature from two date columns and then used plots to find out what drives that delay
@@ -45,11 +45,13 @@ Freight invoices often show up weeks or months after the shipments they are for,
   - Each part includes written explanations of what was found and why, so others can follow what was done
 
 - **E-Portfolio**
-  - This repository lets someone see what was done, what I learned, and how they could view or reproduce it
+  - This index lets someone see what was done, what I learned, and how they could view or reproduce it
 
 ---
 
-## Repository Setup
+## Index Setup
+
+**The File Structure**
 
 ```
 .
@@ -69,7 +71,7 @@ Freight invoices often show up weeks or months after the shipments they are for,
 │   ├── 03_forecast_by_mode.png        # Forecast page screenshot
 │   └── 04_data_terms_definitions.png  # Definitions page screenshot
 └── dashboard/
-    └── Assignment 3 Dashboard.pbix          # Power BI dashboard file
+    └── Assignment 3 Dashboard.pbix    # Power BI dashboard file
 ```
 
 ---
@@ -84,7 +86,7 @@ Three CSV files were provided to us.
 | site_data.csv | Context table for the 5 manufacturing sites (city, country, carriers, currency) |
 | division_data.csv | Context table for 12 division codes and their names |
 
-The transaction data includes the following columns:
+The transaction data includes the following column headers:
 
 | Column | Description |
 |---|---|
@@ -130,7 +132,7 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 
 **The 3-Minute Story**
 
- *Our barn door has closed after our horse escaped, we had an opportunity to get the horse in while the door was opened but we didn't. That is the situation we are in right now, one wave of our invoices have arrived six weeks after our quarter ended. This delay on invoices creates a huge problem financially for what has been billed versus what has been shipped. I propose for every month we forecast the range for the next few months with the invoice costs. When the shipments arrive we should track our errors and see how much we are off by and then try to recalculate the months to come based on our findings.*
+*Our barn door has closed after our horse escaped, we had an opportunity to get the horse in while the door was opened but we didn't. That is the situation we are in right now, one wave of our invoices have arrived six weeks after our quarter ended. This delay on invoices creates a huge problem financially for what has been billed versus what has been shipped. I propose for every month we forecast the range for the next few months with the invoice costs. When the shipments arrive we should track our errors and see how much we are off by and then try to recalculate the months to come based on our findings.*
 
 **The Storyboard**
 
@@ -145,7 +147,6 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 | 3 | We know our data exists when our shipment arrives and how late our invoice arrives |
 | 4 | Figure out the cost between then and when the actual cost arrives (is calculated) |
 | 5 | Present evidence of loss due to late shipments and display it against what we could have saved and possibly gained |
-
 
 **Key results from Assignment 1**
 
@@ -164,8 +165,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 ## Part 2 — Assignment 2: Python Notebook
 
-**Goal:** Test the story with real data by building an invoice delay feature, finding what drives it, and looking for the trend and seasonality that a forecast would need. 
-(*Transportation Cost Estimation and Forecasting*).
+**Goal:** Test the story with real data by building an invoice delay feature, finding what drives it, and looking for the trend and seasonality that a forecast would need. (*Transportation Cost Estimation and Forecasting*).
 
 **What was done**
 
@@ -213,8 +213,6 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
   - Based on my notebook, less container load, express air, less truck load, parcel air, and truck load are growing each year while full container load, standard air, parcel ground, and other are mostly flat
   - Because of this I recommend forecasting each mode separately
   - With only three years of data I can't tell for sure if this is true seasonality or something the company does every year, like budget cycles
-
-
 
 ---
 
@@ -274,15 +272,15 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 **Python notebook**
 
-1. Clone the repository and make sure *tr_data_22_24.csv* is in the *data/* folder
+1. Clone the index and make sure tr_data_22_24.csv is in the data/ folder
 2. Open VS Code and install the Jupyter Notebook Extension and Python Extension
-3. Open the Notebook *Assignment_2.ipynb*. The notebook reads the data from *pd.read(../data/tr_data_22_24.csv)*, so keep the *notebook* and *data* folders next to each other
+3. Open the Notebook Assignment_2.ipynb. The notebook reads the data from pd.read(../data/tr_data_22_24.csv), so keep the notebook and data folders next to each other
 4. Run the notebook from top to bottom. which will give you all of the available visualizations from the notebook
 
 **Power BI dashboard**
 
-1. Install Power BI Desktop 
-2. Open the *assignment 3* file in the dashboard folder
+1. Install Power BI Desktop
+2. Open the assignment 3 file in the dashboard folder
 3. If Power BI asks for the data, press get data and connect it the three CSV files in data
 4. To just preview it, look at the screenshots in the dashboard folder
 
@@ -290,7 +288,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 ---
 
-## What Was Accomplished
+## What was accomplished in the Assignments
 
 | Assignment 1 |
 | --- |
@@ -315,14 +313,13 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 | Added slicers for city, year, and division, error bars, and a binned delay chart |
 | Added a 12-month forecast of invoice amount |
 
-
 ---
 
 ## Author and Course Info
 
-**Zachary Lewis**
-Master of Science in Supply Chain Analytics, California State University San Marcos
-Course: OM 621 (Professor Majid Karimi)
+**Zachary Lewis**  
+Master of Science in Supply Chain Analytics, California State University San Marcos  
+Course: OM 621 (Professor Majid Karimi)  
 Questions about the dashboard: Lewis210@csusm.edu
 
 **References**
