@@ -10,7 +10,7 @@ Email: Zacharylew777@gmail.com
 ---
 
 ## Summary
-- I am a recent Political Science graduate from California State University San Marcos with hands-on experience in public policy research, nonprofit advocacy, and student leadership. I enjoy turning research into action, improving how organizations run, and supporting the people around me.
+- I'm an M.S. in Supply Chain Analytics student at CSUSM with a Political Science background and hands-on experience in Python, SQL, Power BI, and SAP. I turn messy data and complex processes into clear recommendations. My policy research, retail sales, and student leadership experience means I can analyze the numbers and also communicate them to the people who need to act on them.
 
 - Looking for opportunities where I can use my research, communication, and leadership skills to make a difference in my community.
 
@@ -20,7 +20,10 @@ Email: Zacharylew777@gmail.com
 
 This Link will take you to my Educational Milestone page
 
-[Educational Milestones](https://zllewis1.github.io/Educational-Milestones/) 
+[Educational Milestones](https://zllewis1.github.io/Educational-Milestones/)
+
+**Tools:** Power BI, Python, storytelling with data
+Analyzed freight invoice delays at Men's Wearhouse to find where the process breaks down and what it costs. Presented the findings as a 3-minute data story with recommendations.
 
 
 ### OM620 Assignments
@@ -29,12 +32,27 @@ This Link will take you to my 620 Assignments subpage
 
 [OM620 Assignments](https://zllewis1.github.io/OM620Assignments/) 
 
+**Tools:** Python (pandas), SQL
+Cleaned a raw transaction dataset and calculated safety stock levels to balance service levels against inventory cost.
+
 
 ### OM621 Assignments
 
 This Link will take you to my 621 Assignments subpage
 
 [OM621 Assignments](https://zllewis1.github.io/OM621Assignments/) 
+
+**Tools:** Power BI
+Built an interactive dashboard on 2022–2024 transportation data to track [metrics] and support forecasting.
+
+---
+
+### Learned Skills
+
+**Analytics:** Python, SQL, Power BI, forecasting, data cleaning
+**Research and Policy:** Policy research, legislative research, document drafting
+**Operations and Leadership:** Stakeholder communication, event operations, process improvement, meeting facilitation
+**Communications:** Canva, Instagram marketing and advertising
 
 ---
 
@@ -57,6 +75,20 @@ This Link will take you to my 621 Assignments subpage
 ---
 
 ## Work Experience
+
+### Sales Lead, Cole Haan
+*Carlsbad, CA | November 2026 – Present*
+
+- Lead and coach the sales floor team during shifts, setting daily priorities and supporting associates
+- Drive sales through client styling and product knowledge; Focusing on areas with which store needs to reach company standards
+- Handle opening/closing procedures, cash handling, inventory, and visual merchandising
+
+### Consultant, Men's Wearhouse
+*Encinitas, CA | Feb 2026 – Present*
+
+- Provide one-on-one clothing consultations, helping clients build outfits for work, events, and special occasions
+- Work with the store team on inventory and day-to-day operations
+- Provide options to clients that help the store reach its KPI goals for each shift by reccomending extra products and providing 2nd mile service
 
 ### Advocacy & Development Intern, San Diegans for Gun Violence Prevention
 *San Diego, CA | Jan 2026 – May 2026*
@@ -102,21 +134,12 @@ This Link will take you to my 621 Assignments subpage
 
 ## How to Make a Subfolder
 
-[How to make a subpage](https://zllewis1.github.io/portfolio-guide/)
+[Portfolio Guide](https://zllewis1.github.io/portfolio-guide/)
+
+- instructions on how to setup and create an E-portfolio like this
+
 ---
 
-## Learned Skills 
-
-- Policy Research  
-- Legislative Research 
-- Grassroots Organizing 
-- Stakeholder Communication 
-- Event Operations 
-- Customer Service 
-- Document Drafting 
-- Python 
-- Power BI 
-- SQL 
 
 ## Honors and Training
 
