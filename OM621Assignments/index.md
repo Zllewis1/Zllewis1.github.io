@@ -6,6 +6,8 @@ This index contains work for OM 621 on a transportation dataset that was provide
 2. **Assignment 2 — Python notebook:** exploring invoice delays and finding patterns that could support a forecast.
 3. **Power BI dashboard:** an interactive 4-page dashboard with delay, cost, and a 12-month forecast.
 
+- [OM621 Repository](https://github.com/Zllewis1/Zllewis1.github.io/blob/main/OM621Assignments/README.md)
+
 ---
 
 ---
