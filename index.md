@@ -4,6 +4,7 @@
 Email: Zacharylew777@gmail.com 
 
 [LinkedIn](https://www.linkedin.com/in/zachary-lewis-655365297/)
+[My Github Repository](https://github.com/Zllewis1/Zllewis1.github.io)
 
 ---
 
@@ -86,11 +87,11 @@ This Link will take you to my Educational Milestone page
 
 [Educational Milestones](https://zllewis1.github.io/Educational-Milestones/) 
 
-### OM620 Assignments
+### OM621 Assignments
 
-This Link will take you to my 620 Assignments subpage
+This Link will take you to my 621 Assignments subpage
 
-[OM620 Assignments](https://zllewis1.github.io/OM620Assignments/) 
+[OM621 Assignments](https://zllewis1.github.io/OM621Assignments/) 
 
 ---
 

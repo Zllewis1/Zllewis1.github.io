@@ -21,3 +21,18 @@
   [OM620 Assignments](https://zllewis1.github.io/OM620Assignments/)
 
   ---
+
+**OM621 Assignments**
+- This subpage showcases some of the the things I have learned and accomplished during my time in OM621 including
+- Understanding an audience and how to presnt a story out of data
+- Story Boarding
+- Python Visualizations
+- Power BI
+  - Dashboard creation
+  - ETL
+  - Dax codes
+- Making reproducible work
+
+  [OM621 Assignments](https://zllewis1.github.io/OM621Assignments/)
+
+  ---
