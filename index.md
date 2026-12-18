@@ -24,7 +24,7 @@ This Link will take you to my Completed Projects/Educational Milestone page
 
 **Tools:** Power BI, Python, storytelling with data
 
-Analyzed freight invoice delays at Men's Wearhouse to find where the process breaks down and what it costs. Presented the findings as a 3-minute data story with recommendations.
+Analyzed freight invoice delaysto find where the process breaks down and what it costs.
 
 
 ### OM620 Assignments
