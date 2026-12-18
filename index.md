@@ -46,7 +46,7 @@ This Link will take you to my 621 Assignments subpage
 
 **Tools:** Power BI
 
-Built an interactive dashboard on 2022–2024 transportation data to track [metrics] and support forecasting.
+Built an interactive dashboard on 2022–2024 transportation data to track different KPI metrics and support forecasting.
 
 ---
 
