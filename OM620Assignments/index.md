@@ -7,6 +7,8 @@ This subpage showcases some of the the things I have learned and accomplished du
 
 Both assignments are combined in a single notebook with the data in a separate folder on GitHub, so the full understanding of what we did and how it was done can be read by everyone from top to bottom
 
+- [OM620 Repository](https://github.com/Zllewis1/Zllewis1.github.io)
+
 ---
 
 ---
