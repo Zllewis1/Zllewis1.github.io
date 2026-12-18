@@ -62,30 +62,14 @@ Freight invoices often show up weeks or months after the shipments they are for,
 │   └── division_data.csv              # Context table for division codes and names
 ├── notebook/
 │   └── Assignment_2.ipynb             # Python analysis (delay feature, plots, seasonality)
-├── plots/
+├── screenshots/
 │   ├── storyboard.png                 # Assignment 1 storyboard
-│   ├── site_task_counts.png           # Tasks by site
-│   ├── site_task_counts_by_region.png # Tasks by site and region
-│   ├── mode_task_counts.png           # Tasks by mode
-│   ├── delay_hist_by_region.png       # Delay histogram by region
-│   ├── delay_hist_by_site.png         # Delay histogram by site
-│   ├── delay_density_by_region.png    # Delay density by region
-│   ├── delay_density_by_site.png      # Delay density by site
-│   ├── delay_vs_amount.png            # Delay vs invoice amount
-│   ├── delay_vs_amount_by_region.png  # Delay vs invoice amount by region
-│   ├── delay_vs_amount_by_site.png    # Delay vs invoice amount by site
-│   ├── delay_by_mode_boxplot.png      # Delay by mode
-│   ├── invoice_time_raw.png           # Raw invoice over time chart
-│   ├── aggregation_levels.png         # Weekly, monthly, quarterly
-│   ├── monthly_invoice_by_mode.png    # Monthly totals by mode
-│   ├── seasonality_by_mode_draft.png  # Year over year by mode (first version)
-│   └── seasonality_by_mode_final.png  # Year over year by mode (final version)
-└── pbi/
-    ├── <dashboard_name>.pbix          # Power BI dashboard file
-    ├── 01_overview.png                # Overview page screenshot
-    ├── 02_delay_analysis.png          # Delay Analysis page screenshot
-    ├── 03_forecast_by_mode.png        # Forecast page screenshot
-    └── 04_data_terms_definitions.png  # Definitions page screenshot
+│   ├── 01_overview.png                # Overview page screenshot
+│   ├── 02_delay_analysis.png          # Delay Analysis page screenshot
+│   ├── 03_forecast_by_mode.png        # Forecast page screenshot
+│   └── 04_data_terms_definitions.png  # Definitions page screenshot
+└── dashboard/
+    └── Assignment 3 Dashboard.pbix          # Power BI dashboard file
 ```
 
 ---
@@ -123,7 +107,7 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 | CH22 | Guangzhou | China |
 | NL6F | Rotterdam | Netherlands |
 
-**Note on missing values:** the files use the text `NA` for unknown values (8,250 rows for site, 22,956 for division, and 642 for mode). Python reads these as missing, which is why the notebook charts show a `nan` bar. I kept these rows because they still have valid dates and invoice amounts.
+**Note on missing values:** the files uses NA for unknown values (8,250 rows for site, 22,956 for division, and 642 for mode). Python reads these as missing, which is why the notebook charts show a nan bar. I kept these rows because they still have dates and invoice amounts that I did not want to delete.
 
 ---
 
@@ -150,7 +134,7 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 
 **The Storyboard**
 
-![Storyboard](plots/storyboard.png)
+![Storyboard](screenshots/storyboard.png)
 
 The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
@@ -242,7 +226,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 - **Page 1 — Overview**
 
-  ![Overview](dashboard/01_overview.png)
+  ![Overview](screenshots/01_overview.png)
 
   - Multi-row cards by city show the average delay and the total cost which can be picked to see the individual metrics for each
   - A clustered bar chart shows the sum of invoice amount by transportation mode and region
@@ -250,7 +234,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 - **Page 2 — Delay Analysis**
 
-  ![Delay Analysis](dashboard/02_delay_analysis.png)
+  ![Delay Analysis](screenshots/02_delay_analysis.png)
 
   - A clustered bar chart with error bars shows the average delay by transportation mode
   - A binned column chart shows how many transactions fall at each delay length for each mode
@@ -258,14 +242,14 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 - **Page 3 — Forecast by Mode**
 
-  ![Forecast](dashboard/03_forecast_by_mode.png)
+  ![Forecast](screenshots/03_forecast_by_mode.png)
 
   - A line chart of the sum of invoice amount by year and month with a 12-month forecast made with the Analyze tab
   - Drill down was used to look at specific years and months
 
 - **Page 4 — Data Terms and Definitions**
 
-  ![Definitions](dashboard/04_data_terms_definitions.png)
+  ![Definitions](screenshots/04_data_terms_definitions.png)
 
   - Gives an overview of the project, the data source, the two YouTube tutorials I used for the multi-row cards, and definitions for Avg Delay, City, Delay, Invoice amount, Mode, Region, Site, and Year
 
@@ -275,6 +259,7 @@ The storyboard has 5 handwritten cards that are read in the order of the arrows:
 - Chon Buri, Guangzhou, and Rotterdam have the longest average delays (about 26.5–26.9 days) compared to about 19 days for Louisville and Cincinnati
 - Less container load averages about 60 days of delay and full container load about 30, while parcel is about 1. These match the notebook
 - Less container load and full container load are the largest cost in every region
+- Less container load an full container load are the largest cost in every region
 - The confidence band on the forecast is wide and goes below zero, so the forecast should be read as a rough range and not an exact number
 
 **How to use the dashboard**
