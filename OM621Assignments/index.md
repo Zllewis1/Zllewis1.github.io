@@ -72,7 +72,7 @@ Freight invoices often show up weeks or months after the shipments they are for,
 │   ├── 02_delay_analysis.png          # Delay Analysis page screenshot
 │   ├── 03_forecast_by_mode.png        # Forecast page screenshot
 │   └── 04_data_terms_definitions.png  # Definitions page screenshot
-└── dashboard/
+└── pbi/
     └── Assignment 3 Dashboard.pbix    # Power BI dashboard file
 ```
 
