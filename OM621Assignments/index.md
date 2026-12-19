@@ -117,7 +117,7 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 
 ## Part 1 — Assignment 1: The 3-Minute Story and Storyboard
 
-**Goal:** Explain the late invoice problem for a real company and plan how data could solve it. The full written answers are in [OM621Assignment_1.pdf](OM621Assignment_1.pdf).
+**Goal:** Explain the late invoice problem for a real company and plan how data could solve it.
 
 **What was done**
 
