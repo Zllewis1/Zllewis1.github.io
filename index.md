@@ -10,9 +10,15 @@ Email: Zacharylew777@gmail.com
 ---
 
 ## Summary
-- I'm an M.S. in Supply Chain Analytics student at CSUSM with a Political Science background and hands-on experience in Python, SQL, Power BI, and SAP. I turn messy data and complex processes into clear recommendations. My policy research, retail sales, and student leadership experience means I can analyze the numbers and also communicate them to the people who need to act on them.
+-M.S. Supply Chain Analytics student at CSUSM with a Political Science background and hands-on experience in Python, SQL, Power BI, and SAP.
 
-- Looking for opportunities where I can use my research, communication, and leadership skills to make a difference in my community.
+Through my coursework and portfolio projects, I've gained hands-on experience building interactive dashboards with drill-through pages and dynamic filters, preparing large multi-source datasets for analysis, and forecasting trends from historical data. I'm comfortable working through the full process, from structuring the data and finding patterns to presenting results that support decisions.
+
+My background outside of analytics adds to that technical foundation. My Political Science degree gave me experience in policy research and critical analysis. Working in retail sales gave me daily practice listening to people and explaining things clearly. Serving as a student organization president gave me experience leading teams, managing budgets and communications, and bringing people together around a common goal. As a result, I can analyze the numbers and also communicate them to the people who need to act on them.
+
+- I'm looking to apply this experience to supply chain and operations challenges, and I'm always open to connecting with others in the field.
+
+- I'm always open to opportunities where I can use my research, communication, and leadership skills to make a difference in my community.
 
 ---
 
