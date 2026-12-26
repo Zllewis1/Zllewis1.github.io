@@ -134,8 +134,6 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 
 **The Storyboard**
 
-![Storyboard](screenshots/storyboard.png)
-
 The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
 | Card | What it says |
