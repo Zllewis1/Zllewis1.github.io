@@ -17,7 +17,7 @@ This index contains work for OM 621 on a transportation dataset that was provide
 Freight invoices often show up weeks or months after the shipments they are for, so a company can't budget accurately or assign costs to the right division. This project looks at that problem in three steps.
 
 - **Storytelling (Assignment 1)**
-  - I picked Men's Wearhouse (where I work) and wrote a Who, What, and How for the Director of Supply Chain.
+  - I picked where I work as a placeholder for this assignment and wrote a Who, What, and How for the supposed Director of Supply Chain.
   - I told the problem as a 3-minute story and a 5-card storyboard. The idea was to forecast invoice costs a few months ahead, compare them to the invoices that actually arrive, and use the error to make the next forecast better.
 - **Python notebook (Assignment 2)**
   - I tested that idea on 208,799 real transactions (2022–2024) worth about $2.67B in invoices.
@@ -137,8 +137,6 @@ Shipping dates go from 2022-01-01 to 2024-12-30 and invoice dates go to 2025-04-
 *Our barn door has closed after our horse escaped, we had an opportunity to get the horse in while the door was opened but we didn't. That is the situation we are in right now, one wave of our invoices have arrived six weeks after our quarter ended. This delay on invoices creates a huge problem financially for what has been billed versus what has been shipped. I propose for every month we forecast the range for the next few months with the invoice costs. When the shipments arrive we should track our errors and see how much we are off by and then try to recalculate the months to come based on our findings.*
 
 **The Storyboard**
-
-![Storyboard](screenshots/storyboard.png)
 
 The storyboard has 5 handwritten cards that are read in the order of the arrows:
 
